@@ -1,0 +1,20 @@
+{
+  "name": "pytest_manual_marker",
+  "package": "pytest-manual-marker",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_manual_marker للغة APL",
+  "description": "مكتبة pytest_manual_marker للغة APL. كلمات عربية للغة APL تلف حزمة pytest_manual_marker.",
+  "entry": "pytest_manual_marker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-manual-marker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_manual_marker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_manual_marker"
+}
