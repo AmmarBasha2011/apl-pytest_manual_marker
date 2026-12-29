@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة pytest_manual_marker للغة APL
 
 مكتبة pytest_manual_marker للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_manual_marker`.
